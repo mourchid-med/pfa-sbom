@@ -1,0 +1,13 @@
+{
+  "scenario": "propre",
+  "date_scan": "2026-11-28",
+  "os": "Ubuntu 22.04.2 LTS",
+  "noyau_actif": "6.8.0-124-generic",
+  "paquets_dpkg": 1808,
+  "outil": "syft 1.57.1",
+  "duree_scan_min": 40,
+  "composants_bruts": 19421,
+  "composants_livres": 2453,
+  "perimetre": "sans fichiers, sans snaps, sans modules noyau, sans .deb non installes",
+  "notes": "wazuh-agent installe (autre lab) ; snort et clamav arretes pendant le scan"
+}

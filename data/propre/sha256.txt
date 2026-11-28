@@ -1,0 +1,2 @@
+7a798e66ddd2a33be692ac1be6e6d50b1e8141e713d6c6a7a48d1c1e3a5379d6  sbom-cdx.json
+0fac6bd7b45df0e0cd004b595819e9af8b46461c7249e951d32e5beaf418be0e  sbom-spdx.json
