@@ -1,0 +1,1 @@
+{ "type": "conteneur", "cible": "ubuntu-22.04", "image": "ubuntu:22.04", "date_scan": "2026-12-01", "outil": "syft 1.57.1", "composants": 2396 }
