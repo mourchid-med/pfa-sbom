@@ -1,1 +1,10 @@
-{ "type": "conteneur", "cible": "nginx-1.18", "image": "nginx:1.18", "date_scan": "2026-12-01", "outil": "syft 1.57.1", "composants": 3541 }
+{
+  "type": "conteneur",
+  "cible": "nginx-1.18",
+  "image": "nginx:1.18",
+  "date_scan": "2026-12-01",
+  "outil": "syft 1.57.1",
+  "composants": 137,
+  "composants_bruts": 3541,
+  "perimetre": "sans fichiers (paquets et bibliothèques uniquement)"
+}

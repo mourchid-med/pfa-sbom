@@ -1,1 +1,10 @@
-{ "type": "conteneur", "cible": "python-3.8-slim", "image": "python:3.8-slim", "date_scan": "2026-12-01", "outil": "syft 1.57.1", "composants": 3362 }
+{
+  "type": "conteneur",
+  "cible": "python-3.8-slim",
+  "image": "python:3.8-slim",
+  "date_scan": "2026-12-01",
+  "outil": "syft 1.57.1",
+  "composants": 123,
+  "composants_bruts": 3362,
+  "perimetre": "sans fichiers (paquets et bibliothèques uniquement)"
+}

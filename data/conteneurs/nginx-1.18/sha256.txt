@@ -1,1 +1,1 @@
-972e145cdd3cb2fbbaf215eae5e0ee8a2d0746aae68a35895abcdb6eed6923f6  sbom-cdx.json
+ac5166cdcbc5615deae5cdaafd09c6ae026d2446ad73949887cab16015aa68bc  sbom-cdx.json
