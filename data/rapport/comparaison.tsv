@@ -1,0 +1,5 @@
+cible	communes	grype_seul	trivy_seul	accord_pct
+propre	9611	2679	466	75
+nginx-1.18	268	85	10	73
+python-3.8-slim	331	74	21	77
+ubuntu-22.04	51	38	0	57
