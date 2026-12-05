@@ -1,0 +1,10 @@
+{
+  "date_analyse": "2026-12-05T11:30:40Z",
+  "grype": "0.122.1",
+  "grype_db": "2026-12-05T06:20:24Z",
+  "trivy": "0.77.0",
+  "trivy_db": "2026-12-05T07:03:35.145195347",
+  "kev_catalogue": "2026.12.04",
+  "epss": "#model_version:v2026.06.15,score_date:2026-12-04T12:00:22Z",
+  "seuil_epss_p2": 0.1
+}
